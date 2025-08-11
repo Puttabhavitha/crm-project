@@ -1,0 +1,34 @@
+.table-container {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.project-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; /* Ensures consistent spacing */
+}
+
+.project-table th,
+.project-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+  word-wrap: break-word; /* Prevents text mixing */
+}
+
+.project-table th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.project-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.project-table tr:hover {
+  background-color: #f1f1f1;
+}
